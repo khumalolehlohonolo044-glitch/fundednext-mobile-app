@@ -1,0 +1,44 @@
+{
+  "mobile_fundednext_config": {
+    "account_settings": {
+      "account_size": 25000,
+      "profit_target": 2000,
+      "max_loss": 2500,
+      "daily_loss_limit": 1250,
+      "risk_per_trade": 0.5
+    },
+    "trading_settings": {
+      "symbols": ["EURUSD", "GBPUSD", "USDJPY"],
+      "max_positions": 3,
+      "max_positions_per_symbol": 1,
+      "sl_points": 50,
+      "tp_points": 100
+    },
+    "mobile_optimization": {
+      "update_interval": 60,
+      "data_points": 50,
+      "notification_cooldown": 300,
+      "battery_saver_mode": true,
+      "low_data_mode": false
+    },
+    "mt5_connection": {
+      "server": "FundedNext-Server 3",
+      "account": null,
+      "password": null,
+      "timeout": 30
+    },
+    "notifications": {
+      "trade_alerts": true,
+      "profit_target_alerts": true,
+      "loss_limit_alerts": true,
+      "connection_alerts": true,
+      "daily_summary": true
+    },
+    "ai_settings": {
+      "confidence_threshold": 0.65,
+      "model_update_frequency": 100,
+      "feature_count": 9,
+      "prediction_lookback": 50
+    }
+  }
+}
